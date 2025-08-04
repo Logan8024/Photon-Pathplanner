@@ -1,0 +1,27 @@
+{
+  "location": {
+    "front": -12.828125,
+    "left": 9.75
+  },
+  "absoluteEncoderOffset": -0.09399414062,
+  "drive": {
+    "type": "falcon",
+    "id": 20,
+    "canbus": null
+  },
+  "angle": {
+    "type": "falcon",
+    "id": 8,
+    "canbus": null
+  },
+  "inverted": {
+    "angle": true,
+    "drive": false
+  },
+  "encoder": {
+    "type": "cancoder",
+    "id": 14,
+    "canbus": null
+  },
+  "absoluteEncoderInverted": false
+}
